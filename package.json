@@ -11,13 +11,13 @@
 		"check": "oxfmt && oxlint --fix"
 	},
 	"dependencies": {
-		"@hono/node-server": "^2.1.6",
+		"@hono/node-server": "^2.1.11",
 		"ejs": "^7.0.2",
-		"hono": "^4.13.16"
+		"hono": "^4.13.21"
 	},
 	"devDependencies": {
 		"@types/ejs": "^3.1.5",
-		"@types/node": "^26.6.5",
+		"@types/node": "^26.6.7",
 		"tsx": "^4.23.15",
 		"typescript": "^7.0.2"
 	}
